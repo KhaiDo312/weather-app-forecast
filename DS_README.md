@@ -53,7 +53,7 @@ openai (optional — for AI insights)
 
 ## Key Results
 
-- **Best Model:** Gradient Boosting / Random Forest with strong R² scores
+- **Best Model:** Linear Regression / Ridge Regression with strong R² scores
 - **Ensemble** model provides robust performance combining multiple approaches
 - **Anomaly Detection** identified ~3% of records as extreme weather events
 - **Feature Importance** consistently highlights lag features and atmospheric pressure as top predictors
